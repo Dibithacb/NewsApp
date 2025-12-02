@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.newsCard .card {
+  height: 100%;
+  margin-bottom: 10px;
+}
+
+.newsCard .card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.news_img {
+  height: 200px;
+  width: 100%;
+  object-fit: fill;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+.page-link {
+  border: 1px solid #0d1ceb !important;
+}
+
+.Cus_pagination {
+    position: sticky;
+  padding-bottom: 60px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
